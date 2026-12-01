@@ -13,8 +13,6 @@ subtitle = ""
 weight = 100 
 
 +++
-##### OECD Expert Group on AI Compute
-
 ##### Expert and Editorial Service
 - Member, OECD Expert Group on AI Compute, 2026 - date
 - Associate Editor, IEEE Computer Architecture Letters (CAL), 2026 - date
