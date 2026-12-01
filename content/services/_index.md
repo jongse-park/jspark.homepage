@@ -13,11 +13,14 @@ subtitle = ""
 weight = 100 
 
 +++
-##### Associate Editor
-- IEEE Computer Architecture Letters (CAL), 2026 - date
+##### OECD Expert Group on AI Compute
 
-<!-- ##### Area Chair
-- ISCA 2027 -->
+##### Expert and Editorial Service
+- Member, OECD Expert Group on AI Compute, 2026 - date
+- Associate Editor, IEEE Computer Architecture Letters (CAL), 2026 - date
+
+##### Area Chair
+- ISCA 2027 
 
 ##### Program Committee
 - HPCA 2023/2025/2026/2027
