@@ -14,8 +14,9 @@ weight = 100
 
 +++
 ##### Expert and Editorial Service
-- Member, OECD Expert Group on AI Compute, 2026 - date
 - Associate Editor, IEEE Computer Architecture Letters (CAL), 2026 - date
+- Member, OECD Expert Group on AI Compute, 2026 - date
+- Member, Technical Expert Committee for K-Cloud Technology Development Program (IITP), 2026 - 2028
 
 ##### Area Chair
 - ISCA 2027 
